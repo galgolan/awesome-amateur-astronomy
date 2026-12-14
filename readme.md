@@ -51,6 +51,7 @@ Amateur Astronomy software categorized by use
 
 ### Calculators
 - [Astronomy.Tools](https://astronomy.tools/) - Online Field of View calculator for different telescope/eyepiece/camera/binocular combinations.
+- [CosmoRandom](https://cosmorandom.space/) - Free random space object generator with 79 celestial object profiles, a weight-on-planets calculator, a daily mystery puzzle and astronomy guides. No signup needed.
 
 ## Articles & Guides
 
